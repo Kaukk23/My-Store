@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart Digital Store</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>🚀 Smart Digital Store</h1>
+<p>Premium Digital Products Under ₹100</p>
+</header>
+
+<section class="products">
+
+<div class="card">
+<h2>Instagram Growth Guide</h2>
+<ul>
+<li>Step-by-step growth strategy</li>
+<li>Reel viral formula</li>
+<li>Hashtag list included</li>
+</ul>
+<div class="price">₹49</div>
+<button onclick="buyProduct('Instagram Growth Guide')">Buy Now</button>
+</div>
+
+<div class="card">
+<h2>AI Prompt Pack</h2>
+<ul>
+<li>100+ AI prompts</li>
+<li>Content creation prompts</li>
+<li>Business prompts</li>
+</ul>
+<div class="price">₹79</div>
+<button onclick="buyProduct('AI Prompt Pack')">Buy Now</button>
+</div>
+
+<div class="card">
+<h2>Canva Template Bundle</h2>
+<ul>
+<li>Instagram post templates</li>
+<li>Story templates</li>
+<li>Editable design files</li>
+</ul>
+<div class="price">₹99</div>
+<button onclick="buyProduct('Canva Template Bundle')">Buy Now</button>
+</div>
+
+</section>
+
+<footer>
+<p>© 2026 Smart Digital Store</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
